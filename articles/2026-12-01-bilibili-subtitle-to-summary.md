@@ -1,3 +1,12 @@
+---
+title: 用 WorkBuddy 提取 B 站视频字幕，并自动生成摘要
+date: 2026-12-01
+tags: [workbuddy, bilibili, 字幕, 摘要, 教程]
+summary: 面向普通用户的操作教程，讲清字幕获取与 AI 摘要的分工，附三种取字幕方式和可直接复制的提示词模板。
+demo: demos/001-bilibili-subtitle
+status: published
+---
+
 # 用 WorkBuddy 提取 B 站视频字幕，并自动生成摘要
 
 > 面向普通用户的操作教程 · 全程不需要写代码
@@ -88,7 +97,7 @@ WorkBuddy 会自己打开浏览器、点开字幕、把文字读出来存成文�
 如果你要处理十几个视频，或者视频长达两小时，手动操作太累，可以用项目里附带的脚本：
 
 ```bash
-python scripts/fetch_bilibili_subtitle.py BV1xx411c7mD --cookie "你的SESSDATA"
+python demos/001-bilibili-subtitle/src/fetch_bilibili_subtitle.py BV1xx411c7mD --cookie "你的SESSDATA"
 ```
 
 **这里有个绕不开的限制**：B 站的字幕数据只对**已登录**的用户开放，未登录访问接口会返回空列表。所以脚本需要你的 `SESSDATA`（登录凭证）。
